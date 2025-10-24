@@ -1,0 +1,60 @@
+name: Mouse Heart Data
+output_dir: ../docs
+navbar:
+  title: Mouse Heart Data
+  left:
+  - text: Home
+    href: index.html
+  - text: About
+    href: about.html
+  - text: Analysis
+    menu:
+    - text: Quality
+      href: quality.html
+    - text: Normalization
+      href: normalization.html
+    - text: Integration
+      href: integration.html
+    - text: Feature
+      href: feature.html
+    - text: Dimensionality
+      href: dimension.html
+    - text: Clustering
+      href: clustering.html
+    - text: Doublet
+      href: doublet.html
+    - text: Markers
+      href: markers.html
+    - text: Annotation
+      href: annotation.html
+    - text: Comparison
+      href: comparison.html
+    - text: Trajectory
+      href: trajectory.html
+    - text: Reference
+      href: reference.html
+    - text: Interactive
+      href: interactive.html
+    - text: 01-Analysis
+      href: 01-analysis.html
+    - text: 02-Analysis
+      href: 02-analysis.html
+    - text: 03-Analysis
+      href: 03-analysis.html
+    - text: 04-Analysis
+      href: 04-analysis.html
+    - text: 05-Analysis
+      href: 05-analysis.html
+    - text: 06-Analysis
+      href: 06-analysis.html
+  right:
+  - icon: fa-github
+    text: Source code
+    href: https://github.com/jma1991/heart
+output:
+  workflowr::wflow_html:
+    toc: yes
+    toc_float: yes
+    theme: cosmo
+    highlight: textmate
+    df_print: paged
